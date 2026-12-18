@@ -1,6 +1,6 @@
 cask "dft" do
-  version "1.4.3"
-  sha256 "ccd5d1bec20f11343fc15f177f7211aed898e103d2cfd467ad2ec5db7fb116c6"
+  version "1.4.4"
+  sha256 "a8bf1da8b0208642f5d84013ec823fa8cefdecdac5695f5d859dcb0864371077"
 
   url "https://github.com/DirkFust/homebrew-tap/releases/download/dft-v#{version}/DFT-#{version}.zip"
   name "DFT"
